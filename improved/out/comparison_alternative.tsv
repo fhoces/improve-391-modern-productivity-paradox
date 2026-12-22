@@ -1,0 +1,55 @@
+series	item	where	value	equal_at_printed_digits	within_4_percent
+LP	coefficient	Table 1.1, book page 34	0.03834	False	False
+TFP	coefficient	Table 1.1, book page 34	0.120765	False	False
+TFPua	coefficient	Table 1.1, book page 34	0.132518	False	False
+LP	constant	Table 1.1, book page 34	2.053967	False	False
+TFP	constant	Table 1.1, book page 34	0.922012	False	True
+TFPua	constant	Table 1.1, book page 34	0.933509	False	True
+LP	observations	Table 1.1, book page 34	50.0	True	True
+TFP	observations	Table 1.1, book page 34	50.0	True	True
+TFPua	observations	Table 1.1, book page 34	50.0	True	True
+LP	r_squared	Table 1.1, book page 34	0.001837	False	False
+TFP	r_squared	Table 1.1, book page 34	0.018719	False	False
+TFPua	r_squared	Table 1.1, book page 34	0.022836	False	False
+LP	se_coefficient_newey_west_1	Table 1.1, book page 34	0.177276	True	True
+TFP	se_coefficient_newey_west_1	Table 1.1, book page 34	0.160171	False	True
+TFPua	se_coefficient_newey_west_1	Table 1.1, book page 34	0.180314	False	True
+LP	se_constant_newey_west_1	Table 1.1, book page 34	0.411057	False	True
+TFP	se_constant_newey_west_1	Table 1.1, book page 34	0.189483	False	True
+TFPua	se_constant_newey_west_1	Table 1.1, book page 34	0.251129	False	True
+LP	se_coefficient_cluster_decade	Table 1.2, book page 34	0.298938	False	False
+TFP	se_coefficient_cluster_decade	Table 1.2, book page 34	0.243657	False	True
+TFPua	se_coefficient_cluster_decade	Table 1.2, book page 34	0.3513	False	True
+LP	se_constant_cluster_decade	Table 1.2, book page 34	0.751692	False	False
+TFP	se_constant_cluster_decade	Table 1.2, book page 34	0.317567	False	True
+TFPua	se_constant_cluster_decade	Table 1.2, book page 34	0.505962	False	True
+LP	se_coefficient_newey_west_2	Table 1A.1, book page 52	0.205521	False	True
+TFP	se_coefficient_newey_west_2	Table 1A.1, book page 52	0.180254	False	True
+TFPua	se_coefficient_newey_west_2	Table 1A.1, book page 52	0.212288	False	True
+LP	se_constant_newey_west_2	Table 1A.1, book page 52	0.478115	False	True
+TFP	se_constant_newey_west_2	Table 1A.1, book page 52	0.21266	False	True
+TFPua	se_constant_newey_west_2	Table 1A.1, book page 52	0.295987	False	True
+LP	se_coefficient_newey_west_3	Table 1A.1, book page 52	0.224677	False	True
+TFP	se_coefficient_newey_west_3	Table 1A.1, book page 52	0.192093	False	True
+TFPua	se_coefficient_newey_west_3	Table 1A.1, book page 52	0.236553	False	True
+LP	se_constant_newey_west_3	Table 1A.1, book page 52	0.523833	False	True
+TFP	se_constant_newey_west_3	Table 1A.1, book page 52	0.224767	False	True
+TFPua	se_constant_newey_west_3	Table 1A.1, book page 52	0.329693	False	True
+LP	se_coefficient_newey_west_4	Table 1A.1, book page 52	0.239262	False	True
+TFP	se_coefficient_newey_west_4	Table 1A.1, book page 52	0.201932	False	True
+TFPua	se_coefficient_newey_west_4	Table 1A.1, book page 52	0.25535	False	False
+LP	se_constant_newey_west_4	Table 1A.1, book page 52	0.558958	False	True
+TFP	se_constant_newey_west_4	Table 1A.1, book page 52	0.233909	False	False
+TFPua	se_constant_newey_west_4	Table 1A.1, book page 52	0.355125	False	True
+LP	se_coefficient_newey_west_10	Table 1A.1, book page 52	0.274339	False	True
+TFP	se_coefficient_newey_west_10	Table 1A.1, book page 52	0.226578	False	True
+TFPua	se_coefficient_newey_west_10	Table 1A.1, book page 52	0.299625	False	True
+LP	se_constant_newey_west_10	Table 1A.1, book page 52	0.6467	False	True
+TFP	se_constant_newey_west_10	Table 1A.1, book page 52	0.247356	False	True
+TFPua	se_constant_newey_west_10	Table 1A.1, book page 52	0.399473	False	True
+LP	se_coefficient_robust	September 2017 draft, regression table, printed page 13	0.132964	False	True
+TFP	se_coefficient_robust	September 2017 draft, regression table, printed page 13	0.125453	False	True
+TFPua	se_coefficient_robust	September 2017 draft, regression table, printed page 13	0.133074	False	True
+LP	se_constant_robust	September 2017 draft, regression table, printed page 13	0.307265	False	True
+TFP	se_constant_robust	September 2017 draft, regression table, printed page 13	0.15048	False	True
+TFPua	se_constant_robust	September 2017 draft, regression table, printed page 13	0.185117	False	True

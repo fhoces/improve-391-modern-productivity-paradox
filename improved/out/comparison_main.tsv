@@ -1,0 +1,55 @@
+series	item	where	value	equal_at_printed_digits	within_4_percent
+LP	coefficient	Table 1.1, book page 34	0.058647	False	False
+TFP	coefficient	Table 1.1, book page 34	0.135528	True	True
+TFPua	coefficient	Table 1.1, book page 34	0.158316	True	True
+LP	constant	Table 1.1, book page 34	2.018348	False	True
+TFP	constant	Table 1.1, book page 34	0.911014	True	True
+TFPua	constant	Table 1.1, book page 34	0.910412	True	True
+LP	observations	Table 1.1, book page 34	50.0	True	True
+TFP	observations	Table 1.1, book page 34	50.0	True	True
+TFPua	observations	Table 1.1, book page 34	50.0	True	True
+LP	r_squared	Table 1.1, book page 34	0.004206	False	False
+TFP	r_squared	Table 1.1, book page 34	0.022891	True	True
+TFPua	r_squared	Table 1.1, book page 34	0.030473	True	True
+LP	se_coefficient_newey_west_1	Table 1.1, book page 34	0.179114	False	True
+TFP	se_coefficient_newey_west_1	Table 1.1, book page 34	0.158191	True	True
+TFPua	se_coefficient_newey_west_1	Table 1.1, book page 34	0.187029	True	True
+LP	se_constant_newey_west_1	Table 1.1, book page 34	0.414491	False	False
+TFP	se_constant_newey_west_1	Table 1.1, book page 34	0.188155	True	True
+TFPua	se_constant_newey_west_1	Table 1.1, book page 34	0.258936	True	True
+LP	se_coefficient_cluster_decade	Table 1.2, book page 34	0.306602	False	False
+TFP	se_coefficient_cluster_decade	Table 1.2, book page 34	0.248387	False	True
+TFPua	se_coefficient_cluster_decade	Table 1.2, book page 34	0.356115	False	True
+LP	se_constant_cluster_decade	Table 1.2, book page 34	0.764014	False	False
+TFP	se_constant_cluster_decade	Table 1.2, book page 34	0.329604	False	False
+TFPua	se_constant_cluster_decade	Table 1.2, book page 34	0.503791	False	True
+LP	se_coefficient_newey_west_2	Table 1A.1, book page 52	0.209373	False	True
+TFP	se_coefficient_newey_west_2	Table 1A.1, book page 52	0.181464	True	True
+TFPua	se_coefficient_newey_west_2	Table 1A.1, book page 52	0.220897	True	True
+LP	se_constant_newey_west_2	Table 1A.1, book page 52	0.486543	False	False
+TFP	se_constant_newey_west_2	Table 1A.1, book page 52	0.215717	True	True
+TFPua	se_constant_newey_west_2	Table 1A.1, book page 52	0.306337	True	True
+LP	se_coefficient_newey_west_3	Table 1A.1, book page 52	0.230391	False	True
+TFP	se_coefficient_newey_west_3	Table 1A.1, book page 52	0.196589	True	True
+TFPua	se_coefficient_newey_west_3	Table 1A.1, book page 52	0.246052	True	True
+LP	se_constant_newey_west_3	Table 1A.1, book page 52	0.536969	False	False
+TFP	se_constant_newey_west_3	Table 1A.1, book page 52	0.232873	True	True
+TFPua	se_constant_newey_west_3	Table 1A.1, book page 52	0.341235	True	True
+LP	se_coefficient_newey_west_4	Table 1A.1, book page 52	0.246159	False	True
+TFP	se_coefficient_newey_west_4	Table 1A.1, book page 52	0.207963	True	True
+TFPua	se_coefficient_newey_west_4	Table 1A.1, book page 52	0.265584	True	True
+LP	se_constant_newey_west_4	Table 1A.1, book page 52	0.574823	False	False
+TFP	se_constant_newey_west_4	Table 1A.1, book page 52	0.244358	True	True
+TFPua	se_constant_newey_west_4	Table 1A.1, book page 52	0.367544	True	True
+LP	se_coefficient_newey_west_10	Table 1A.1, book page 52	0.282785	False	True
+TFP	se_coefficient_newey_west_10	Table 1A.1, book page 52	0.23268	True	True
+TFPua	se_coefficient_newey_west_10	Table 1A.1, book page 52	0.311123	True	True
+LP	se_constant_newey_west_10	Table 1A.1, book page 52	0.664029	False	False
+TFP	se_constant_newey_west_10	Table 1A.1, book page 52	0.257242	True	True
+TFPua	se_constant_newey_west_10	Table 1A.1, book page 52	0.41222	True	True
+LP	se_coefficient_robust	September 2017 draft, regression table, printed page 13	0.133331	False	True
+TFP	se_coefficient_robust	September 2017 draft, regression table, printed page 13	0.121022	True	True
+TFPua	se_coefficient_robust	September 2017 draft, regression table, printed page 13	0.137278	True	True
+LP	se_constant_robust	September 2017 draft, regression table, printed page 13	0.30707	False	True
+TFP	se_constant_robust	September 2017 draft, regression table, printed page 13	0.144991	True	True
+TFPua	se_constant_robust	September 2017 draft, regression table, printed page 13	0.18903	True	True

@@ -1,0 +1,4 @@
+file	address	date	sha256	used
+quarterly_tfp.xls (archived)	http://web.archive.org/web/20170728025843id_/http://www.frbsf.org/economic-research/files/quarterly_tfp.xls	2026-12-22	7d91e114f646f8207ba47c76a6d6573a311fd3e7e41397b155bf185d71f013d3	yes. Produced on 5 June 2017 (its readme sheet); captured on 28 July 2017
+quarterly_tfp.xlsx (current)	https://www.frbsf.org/wp-content/uploads/quarterly_tfp.xlsx?2026-12-21	2026-12-22	394ab7b47f18d62b8000c4e1e5c6619b2eb9f813bdcaf757fb94e60772524a86	no. Fetched and opened, never run (choice C12)
+September 2017 draft (PDF)	https://conference.nber.org/confer/2020/YSAIf20/EB1.pdf	2026-11-18	e690c45d8a757bd3b3f2f35bb1192e24fe619b6caf2b5c180863c45a98a55807	only in test/draft_figure_points.py

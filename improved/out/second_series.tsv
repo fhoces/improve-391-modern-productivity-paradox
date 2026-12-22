@@ -1,0 +1,19 @@
+item	where	first_series	second_series	first_equal_at_printed_digits	second_equal_at_printed_digits	first_within_4_percent	second_within_4_percent
+coefficient	Table 1.1, book page 34	0.058647	0.085697	False	True	False	True
+constant	Table 1.1, book page 34	2.018348	1.948576	False	True	True	True
+observations	Table 1.1, book page 34	50.0	50.0	True	True	True	True
+r_squared	Table 1.1, book page 34	0.004206	0.008709	False	True	False	True
+se_coefficient_newey_west_1	Table 1.1, book page 34	0.179114	0.17728	False	True	True	True
+se_constant_newey_west_1	Table 1.1, book page 34	0.414491	0.398385	False	True	False	True
+se_coefficient_cluster_decade	Table 1.2, book page 34	0.306602	0.292668	False	False	False	True
+se_constant_cluster_decade	Table 1.2, book page 34	0.764014	0.69024	False	False	False	True
+se_coefficient_newey_west_2	Table 1A.1, book page 52	0.209373	0.206556	False	True	True	True
+se_constant_newey_west_2	Table 1A.1, book page 52	0.486543	0.465196	False	True	False	True
+se_coefficient_newey_west_3	Table 1A.1, book page 52	0.230391	0.226716	False	True	True	True
+se_constant_newey_west_3	Table 1A.1, book page 52	0.536969	0.511104	False	True	False	True
+se_coefficient_newey_west_4	Table 1A.1, book page 52	0.246159	0.241838	False	True	True	True
+se_constant_newey_west_4	Table 1A.1, book page 52	0.574823	0.545163	False	True	False	True
+se_coefficient_newey_west_10	Table 1A.1, book page 52	0.282785	0.278008	False	True	True	True
+se_constant_newey_west_10	Table 1A.1, book page 52	0.664029	0.624486	False	True	False	True
+se_coefficient_robust	September 2017 draft, regression table, printed page 13	0.133331	0.132168	False	True	True	True
+se_constant_robust	September 2017 draft, regression table, printed page 13	0.30707	0.296574	False	True	True	True

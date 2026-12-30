@@ -5,8 +5,8 @@
 | Study | Artificial Intelligence and the Modern Productivity Paradox: A Clash of Expectations and Statistics |
 | Authors | Erik Brynjolfsson, Daniel Rock and Chad Syverson, 2019 |
 | Version used | Chapter 1 of The Economics of Artificial Intelligence: An Agenda (University of Chicago Press), pages 23-57, https://www.nber.org/chapters/c14007 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 7 of 7: our code runs from public data and gives the main number and every number of Table 1.1. Marks: "our code", "archived copy of 2017", "series chosen after a first miss". The project lead ruled on this score on 22 December 2026 (section 4) |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 6 of 6: our code runs from public data and gives the main number and every number of Table 1.1. Marks: "our code", "archived copy of 2017", "series chosen after a first miss". The project lead ruled on this score on 22 December 2026 (section 4) |
 | Date | 22 December 2026 |
 | Done by | Fable 5.2 (plan, 20 November 2026) and Claude Opus 5.6 (one agent for the code, checks and report, another for the second check and the second run), under the census project's improvement protocol |
 | Cost | 3.22 dollars at API list prices: 1.84 for the code and its checks and 1.38 for the second check |
@@ -17,7 +17,7 @@ in the next. This work adds code that builds the table from a public file of the
 The first labor productivity series tried misses the main number: the coefficient is 0.0586 against the printed 0.0857, while
 the two other columns match at the printed digits. A second labor productivity series of the same workbook, the one the workbook
 says the Bureau of Labor Statistics publishes, gives 0.0857 and every other number of Table 1.1. It was tried after the first
-miss, and the chapter does not say which series it used. The project lead ruled that the score is 7 of 7, with the mark "series
+miss, and the chapter does not say which series it used. The project lead ruled that the score is 6 of 6, with the mark "series
 chosen after a first miss", because the published series in the same 2017 file gives the main number and every number of Table 1.1.
 
 ## 2. What the authors published
@@ -60,7 +60,7 @@ By the first agent's record, the choices, the match rule and the vintage were fi
 
 - **The rule** was the same sign and within 4 percent of 0.0857. **The first series missed it** (32 percent off). **The second
   series, chosen after that miss, meets it** (less than 0.01 percent off).
-- **The ruling.** On 22 December 2026 the project lead ruled that the score is 7 of 7, with the mark "series chosen after a first
+- **The ruling.** On 22 December 2026 the project lead ruled that the score is 6 of 6, with the mark "series chosen after a first
   miss". The reason: the published Bureau of Labor Statistics labor productivity series, which is in the same 2017 file, gives the
   main number and every number of Table 1.1. The chapter does not say which series it used.
 

@@ -6,7 +6,7 @@ Chapter 1 of *The Economics of Artificial Intelligence: An Agenda*, University o
 
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code, written from
 the chapter by the census project, that builds Tables 1.1, 1.2 and 1A.1 from a public workbook of the San Francisco Fed, with checks and
-a test of the match rule. The project lead ruled that the study scores 7 of 7 on the census scale, with the marks "our code", "archived
+a test of the match rule. The project lead ruled that the study scores 6 of 6 on the census scale, with the marks "our code", "archived
 copy of 2017" and "series chosen after a first miss". Everything is in `improved/`. It holds none of the authors' materials and no input data.
 
 ## Where to get the original materials
